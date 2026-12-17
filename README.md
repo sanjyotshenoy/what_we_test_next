@@ -3,6 +3,7 @@
 **Evidence-grounded experiment design** · Team Zhang et al. · Nucleate Pittsburgh BioHack 2026
 
 Members:
+
 Emmy Nguyen (emmyn@cmu.edu)
 
 Seh Na Mellick (sehna@cmu.edu)
