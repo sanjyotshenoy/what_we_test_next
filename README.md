@@ -2,7 +2,16 @@
 
 **Evidence-grounded experiment design** · Team Zhang et al. · Nucleate Pittsburgh BioHack 2026
 
-A researcher has a compound, a biological target, and a question. If existing evidence answers it, return the
+Members:
+Emmy Nguyen (emmyn@cmu.edu)
+Seh Na Mellick (sehna@cmu.edu)
+Jimmy Hsu (jimmyh2@andrew.cmu.edu)
+Sanjyot Shenoy (sanjyotshenoy@gmail.com)
+Ramith Hettiarachchi (ramith@cmu.edu)
+Xiaochen Zhai (xzhai2@andrew.cmu.edu)
+Aidan Zhang (aidanz@andrew.cmu.edu)
+
+Demo: A researcher has a compound, a biological target, and a question. If existing evidence answers it, return the
 result. If the measurement is missing, help design the experiment that would answer it—with the evidence behind
 the assay choice, concentration range, controls, and procedure available for review.
 
