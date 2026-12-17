@@ -4,11 +4,17 @@
 
 Members:
 Emmy Nguyen (emmyn@cmu.edu)
+
 Seh Na Mellick (sehna@cmu.edu)
+
 Jimmy Hsu (jimmyh2@andrew.cmu.edu)
+
 Sanjyot Shenoy (sanjyotshenoy@gmail.com)
+
 Ramith Hettiarachchi (ramith@cmu.edu)
+
 Xiaochen Zhai (xzhai2@andrew.cmu.edu)
+
 Aidan Zhang (aidanz@andrew.cmu.edu)
 
 Demo: A researcher has a compound, a biological target, and a question. If existing evidence answers it, return the
